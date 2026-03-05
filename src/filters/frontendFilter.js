@@ -1,28 +1,45 @@
 export function frontendFilter(offers) {
 
-  const blocked = [
+  const blockedTech = [
     "shopify",
     "wordpress",
     "magento"
   ]
 
-  const allowed = [
+  const allowedTech = [
     "javascript",
     "typescript",
-    "vue",
-    "react",
-    "angular"
+    "vue"
+  ]
+
+  const titleBlocked = [
+    "lead",
+    "manager",
+    "architect",
+    "principal",
+    "director",
+    "head",
+    "react developer",
+    "react engineer"
   ]
 
   return offers.filter(offer => {
 
     const tech = offer.technology?.toLowerCase() || ""
+    const title = offer.title?.toLowerCase() || ""
 
-    const isBlocked = blocked.some(t => tech.includes(t))
+    const isBlockedTech =
+      blockedTech.some(t => tech.includes(t)) ||
+      blockedTech.some(t => title.includes(t))
 
-    const isAllowed = allowed.some(t => tech.includes(t))
+    const isAllowedTech =
+      allowedTech.some(t => tech.includes(t)) ||
+      allowedTech.some(t => title.includes(t))
 
-    return !isBlocked && isAllowed
+    const isTitleBlocked =
+      titleBlocked.some(t => title.includes(t))
+
+    return !isBlockedTech && isAllowedTech && !isTitleBlocked
 
   })
 
