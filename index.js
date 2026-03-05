@@ -1,16 +1,16 @@
-import fs from "fs"
 import { getAllOffers } from "./src/scrapers/index.js"
 import { saveJSON } from "./src/utils/saveJSON.js"
+import { frontendFilter } from "./src/filters/frontendFilter.js"
 
 async function run() {
 
   const offers = await getAllOffers()
 
-  saveJSON("./data/raw_offers.json", offers)
+  const filtered = frontendFilter(offers)
 
-  console.log("Zapisano ofert:", offers.length)
-  
-  //console.log(offers.slice(0,3))
+  saveJSON("./data/raw_offers.json", filtered)
+
+  console.log("Filtered offers:", filtered.length)
 
 }
 
