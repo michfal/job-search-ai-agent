@@ -2,36 +2,50 @@ import { cleanHtml } from "./cleanHtml.js"
 
 export function buildOfferText(offer) {
 
+  const techKeywords = [
+    "vue",
+    "nuxt",
+    "javascript",
+    "typescript",
+    "html",
+    "css",
+    "mysql",
+    "git",
+    "rest",
+    "ssr"
+  ]
+
+  const stackArray =
+    offer.requirements?.musts
+      ?.map(r => r.value)
+      .filter(v =>
+        techKeywords.some(t =>
+          v.toLowerCase().includes(t)
+        )
+      ) || []
+
+  const stack = stackArray.join(", ")
+
   const requirementsText =
     offer.requirements?.description || ""
 
-  const musts =
-    offer.requirements?.musts
-      ?.map(r => r.value)
-      .join(", ") || ""
+  const description =
+    cleanHtml(requirementsText).slice(0, 1200)
 
-  const nices =
-    offer.requirements?.nices
-      ?.map(r => r.value)
-      .join(", ") || ""
-
-  const description = cleanHtml(requirementsText)
-
-  return `
+  const text = `
 Title:
 ${offer.title}
 
-Technology:
-${offer.technology}
-
-Requirements:
-${musts}
-
-Nice to have:
-${nices}
+Stack:
+${stack}
 
 Description:
 ${description}
-  `.trim()
+`.trim()
+
+  return {
+    stack: stackArray,
+    text
+  }
 
 }
