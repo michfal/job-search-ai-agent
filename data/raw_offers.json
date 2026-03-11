@@ -18,7 +18,76 @@
     },
     "url": "https://nofluffjobs.com/job/front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads",
     "source": "nofluffjobs",
-    "scrapedAt": 1772737432242
+    "scrapedAt": 1773235156240,
+    "requirements": {
+      "musts": [
+        {
+          "value": "Vue.js",
+          "type": "main"
+        },
+        {
+          "value": "MySQL",
+          "type": "main"
+        },
+        {
+          "value": "HTML5",
+          "type": "main"
+        },
+        {
+          "value": "CSS",
+          "type": "main"
+        },
+        {
+          "value": "JavaScript",
+          "type": "main"
+        },
+        {
+          "value": "Nuxt.js",
+          "type": "main"
+        },
+        {
+          "value": "SSR",
+          "type": "main"
+        },
+        {
+          "value": "TypeScript",
+          "type": "main"
+        },
+        {
+          "value": "UI",
+          "type": "main"
+        },
+        {
+          "value": "UX design",
+          "type": "main"
+        },
+        {
+          "value": "Git",
+          "type": "main"
+        },
+        {
+          "value": "GitLab",
+          "type": "main"
+        },
+        {
+          "value": "REST API",
+          "type": "main"
+        },
+        {
+          "value": "Communication skills",
+          "type": "other"
+        }
+      ],
+      "nices": [],
+      "description": "<p><strong>What You'll Need</strong></p>\n<ul>\n<li>5+ years of experience in modern front-end development</li>\n<li>Mastery of <strong>HTML5</strong>, <strong>CSS</strong>, and <strong>JavaScript (ES6+)</strong></li>\n<li>Deep knowledge of <strong>Vue.js</strong> (ideally Vue 3) and <strong>Nuxt.js</strong></li>\n<li>Strong understanding of <strong>SSR</strong>, performance tuning, and <strong>Core Web Vitals</strong></li>\n<li>Experience with <strong>TypeScript</strong> and scalable CSS architecture</li>\n<li>A sharp eye for clean, user-friendly UI/UX design</li>\n<li>Proven ability to create responsive, cross-browser-compatible layouts</li>\n<li>Familiarity with object-oriented principles and modern dev tools</li>\n<li>Proficiency with <strong>Git</strong> (we use GitLab)</li>\n<li>Experience working with <strong>REST APIs</strong></li>\n<li>A proactive, ownership-driven mindset—you don’t wait for permission to solve problems</li>\n<li>Strong English communication skills, both spoken and written</li>\n</ul>\n<p><br><strong>Nice If You Have</strong></p>\n<ul>\n<li>Hands-on experience with <strong>CI/CD pipelines</strong></li>\n<li>Exposure to <strong>React</strong> or other modern JS frameworks</li>\n<li>Understanding of <strong>monorepo</strong> setups and code-sharing strategies</li>\n<li>Knowledge of <strong>performance testing tools</strong> and web optimization techniques</li>\n<li>Experience integrating <strong>payment gateways</strong></li>\n</ul>",
+      "languages": [
+        {
+          "type": "MUST",
+          "code": "en",
+          "level": "NATIVE"
+        }
+      ]
+    }
   },
   {
     "id": "front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-lower-silesian",
@@ -39,7 +108,76 @@
     },
     "url": "https://nofluffjobs.com/job/front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-lower-silesian",
     "source": "nofluffjobs",
-    "scrapedAt": 1772737432242
+    "scrapedAt": 1773235156240,
+    "requirements": {
+      "musts": [
+        {
+          "value": "Vue.js",
+          "type": "main"
+        },
+        {
+          "value": "MySQL",
+          "type": "main"
+        },
+        {
+          "value": "HTML5",
+          "type": "main"
+        },
+        {
+          "value": "CSS",
+          "type": "main"
+        },
+        {
+          "value": "JavaScript",
+          "type": "main"
+        },
+        {
+          "value": "Nuxt.js",
+          "type": "main"
+        },
+        {
+          "value": "SSR",
+          "type": "main"
+        },
+        {
+          "value": "TypeScript",
+          "type": "main"
+        },
+        {
+          "value": "UI",
+          "type": "main"
+        },
+        {
+          "value": "UX design",
+          "type": "main"
+        },
+        {
+          "value": "Git",
+          "type": "main"
+        },
+        {
+          "value": "GitLab",
+          "type": "main"
+        },
+        {
+          "value": "REST API",
+          "type": "main"
+        },
+        {
+          "value": "Communication skills",
+          "type": "other"
+        }
+      ],
+      "nices": [],
+      "description": "<p><strong>What You'll Need</strong></p>\n<ul>\n<li>5+ years of experience in modern front-end development</li>\n<li>Mastery of <strong>HTML5</strong>, <strong>CSS</strong>, and <strong>JavaScript (ES6+)</strong></li>\n<li>Deep knowledge of <strong>Vue.js</strong> (ideally Vue 3) and <strong>Nuxt.js</strong></li>\n<li>Strong understanding of <strong>SSR</strong>, performance tuning, and <strong>Core Web Vitals</strong></li>\n<li>Experience with <strong>TypeScript</strong> and scalable CSS architecture</li>\n<li>A sharp eye for clean, user-friendly UI/UX design</li>\n<li>Proven ability to create responsive, cross-browser-compatible layouts</li>\n<li>Familiarity with object-oriented principles and modern dev tools</li>\n<li>Proficiency with <strong>Git</strong> (we use GitLab)</li>\n<li>Experience working with <strong>REST APIs</strong></li>\n<li>A proactive, ownership-driven mindset—you don’t wait for permission to solve problems</li>\n<li>Strong English communication skills, both spoken and written</li>\n</ul>\n<p><br><strong>Nice If You Have</strong></p>\n<ul>\n<li>Hands-on experience with <strong>CI/CD pipelines</strong></li>\n<li>Exposure to <strong>React</strong> or other modern JS frameworks</li>\n<li>Understanding of <strong>monorepo</strong> setups and code-sharing strategies</li>\n<li>Knowledge of <strong>performance testing tools</strong> and web optimization techniques</li>\n<li>Experience integrating <strong>payment gateways</strong></li>\n</ul>",
+      "languages": [
+        {
+          "type": "MUST",
+          "code": "en",
+          "level": "NATIVE"
+        }
+      ]
+    }
   },
   {
     "id": "front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-kuyavian-pomeranian",
@@ -60,7 +198,76 @@
     },
     "url": "https://nofluffjobs.com/job/front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-kuyavian-pomeranian",
     "source": "nofluffjobs",
-    "scrapedAt": 1772737432242
+    "scrapedAt": 1773235156240,
+    "requirements": {
+      "musts": [
+        {
+          "value": "Vue.js",
+          "type": "main"
+        },
+        {
+          "value": "MySQL",
+          "type": "main"
+        },
+        {
+          "value": "HTML5",
+          "type": "main"
+        },
+        {
+          "value": "CSS",
+          "type": "main"
+        },
+        {
+          "value": "JavaScript",
+          "type": "main"
+        },
+        {
+          "value": "Nuxt.js",
+          "type": "main"
+        },
+        {
+          "value": "SSR",
+          "type": "main"
+        },
+        {
+          "value": "TypeScript",
+          "type": "main"
+        },
+        {
+          "value": "UI",
+          "type": "main"
+        },
+        {
+          "value": "UX design",
+          "type": "main"
+        },
+        {
+          "value": "Git",
+          "type": "main"
+        },
+        {
+          "value": "GitLab",
+          "type": "main"
+        },
+        {
+          "value": "REST API",
+          "type": "main"
+        },
+        {
+          "value": "Communication skills",
+          "type": "other"
+        }
+      ],
+      "nices": [],
+      "description": "<p><strong>What You'll Need</strong></p>\n<ul>\n<li>5+ years of experience in modern front-end development</li>\n<li>Mastery of <strong>HTML5</strong>, <strong>CSS</strong>, and <strong>JavaScript (ES6+)</strong></li>\n<li>Deep knowledge of <strong>Vue.js</strong> (ideally Vue 3) and <strong>Nuxt.js</strong></li>\n<li>Strong understanding of <strong>SSR</strong>, performance tuning, and <strong>Core Web Vitals</strong></li>\n<li>Experience with <strong>TypeScript</strong> and scalable CSS architecture</li>\n<li>A sharp eye for clean, user-friendly UI/UX design</li>\n<li>Proven ability to create responsive, cross-browser-compatible layouts</li>\n<li>Familiarity with object-oriented principles and modern dev tools</li>\n<li>Proficiency with <strong>Git</strong> (we use GitLab)</li>\n<li>Experience working with <strong>REST APIs</strong></li>\n<li>A proactive, ownership-driven mindset—you don’t wait for permission to solve problems</li>\n<li>Strong English communication skills, both spoken and written</li>\n</ul>\n<p><br><strong>Nice If You Have</strong></p>\n<ul>\n<li>Hands-on experience with <strong>CI/CD pipelines</strong></li>\n<li>Exposure to <strong>React</strong> or other modern JS frameworks</li>\n<li>Understanding of <strong>monorepo</strong> setups and code-sharing strategies</li>\n<li>Knowledge of <strong>performance testing tools</strong> and web optimization techniques</li>\n<li>Experience integrating <strong>payment gateways</strong></li>\n</ul>",
+      "languages": [
+        {
+          "type": "MUST",
+          "code": "en",
+          "level": "NATIVE"
+        }
+      ]
+    }
   },
   {
     "id": "front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-lodz",
@@ -81,7 +288,76 @@
     },
     "url": "https://nofluffjobs.com/job/front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-lodz",
     "source": "nofluffjobs",
-    "scrapedAt": 1772737432242
+    "scrapedAt": 1773235156240,
+    "requirements": {
+      "musts": [
+        {
+          "value": "Vue.js",
+          "type": "main"
+        },
+        {
+          "value": "MySQL",
+          "type": "main"
+        },
+        {
+          "value": "HTML5",
+          "type": "main"
+        },
+        {
+          "value": "CSS",
+          "type": "main"
+        },
+        {
+          "value": "JavaScript",
+          "type": "main"
+        },
+        {
+          "value": "Nuxt.js",
+          "type": "main"
+        },
+        {
+          "value": "SSR",
+          "type": "main"
+        },
+        {
+          "value": "TypeScript",
+          "type": "main"
+        },
+        {
+          "value": "UI",
+          "type": "main"
+        },
+        {
+          "value": "UX design",
+          "type": "main"
+        },
+        {
+          "value": "Git",
+          "type": "main"
+        },
+        {
+          "value": "GitLab",
+          "type": "main"
+        },
+        {
+          "value": "REST API",
+          "type": "main"
+        },
+        {
+          "value": "Communication skills",
+          "type": "other"
+        }
+      ],
+      "nices": [],
+      "description": "<p><strong>What You'll Need</strong></p>\n<ul>\n<li>5+ years of experience in modern front-end development</li>\n<li>Mastery of <strong>HTML5</strong>, <strong>CSS</strong>, and <strong>JavaScript (ES6+)</strong></li>\n<li>Deep knowledge of <strong>Vue.js</strong> (ideally Vue 3) and <strong>Nuxt.js</strong></li>\n<li>Strong understanding of <strong>SSR</strong>, performance tuning, and <strong>Core Web Vitals</strong></li>\n<li>Experience with <strong>TypeScript</strong> and scalable CSS architecture</li>\n<li>A sharp eye for clean, user-friendly UI/UX design</li>\n<li>Proven ability to create responsive, cross-browser-compatible layouts</li>\n<li>Familiarity with object-oriented principles and modern dev tools</li>\n<li>Proficiency with <strong>Git</strong> (we use GitLab)</li>\n<li>Experience working with <strong>REST APIs</strong></li>\n<li>A proactive, ownership-driven mindset—you don’t wait for permission to solve problems</li>\n<li>Strong English communication skills, both spoken and written</li>\n</ul>\n<p><br><strong>Nice If You Have</strong></p>\n<ul>\n<li>Hands-on experience with <strong>CI/CD pipelines</strong></li>\n<li>Exposure to <strong>React</strong> or other modern JS frameworks</li>\n<li>Understanding of <strong>monorepo</strong> setups and code-sharing strategies</li>\n<li>Knowledge of <strong>performance testing tools</strong> and web optimization techniques</li>\n<li>Experience integrating <strong>payment gateways</strong></li>\n</ul>",
+      "languages": [
+        {
+          "type": "MUST",
+          "code": "en",
+          "level": "NATIVE"
+        }
+      ]
+    }
   },
   {
     "id": "front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-lublin",
@@ -102,7 +378,76 @@
     },
     "url": "https://nofluffjobs.com/job/front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-lublin",
     "source": "nofluffjobs",
-    "scrapedAt": 1772737432242
+    "scrapedAt": 1773235156240,
+    "requirements": {
+      "musts": [
+        {
+          "value": "Vue.js",
+          "type": "main"
+        },
+        {
+          "value": "MySQL",
+          "type": "main"
+        },
+        {
+          "value": "HTML5",
+          "type": "main"
+        },
+        {
+          "value": "CSS",
+          "type": "main"
+        },
+        {
+          "value": "JavaScript",
+          "type": "main"
+        },
+        {
+          "value": "Nuxt.js",
+          "type": "main"
+        },
+        {
+          "value": "SSR",
+          "type": "main"
+        },
+        {
+          "value": "TypeScript",
+          "type": "main"
+        },
+        {
+          "value": "UI",
+          "type": "main"
+        },
+        {
+          "value": "UX design",
+          "type": "main"
+        },
+        {
+          "value": "Git",
+          "type": "main"
+        },
+        {
+          "value": "GitLab",
+          "type": "main"
+        },
+        {
+          "value": "REST API",
+          "type": "main"
+        },
+        {
+          "value": "Communication skills",
+          "type": "other"
+        }
+      ],
+      "nices": [],
+      "description": "<p><strong>What You'll Need</strong></p>\n<ul>\n<li>5+ years of experience in modern front-end development</li>\n<li>Mastery of <strong>HTML5</strong>, <strong>CSS</strong>, and <strong>JavaScript (ES6+)</strong></li>\n<li>Deep knowledge of <strong>Vue.js</strong> (ideally Vue 3) and <strong>Nuxt.js</strong></li>\n<li>Strong understanding of <strong>SSR</strong>, performance tuning, and <strong>Core Web Vitals</strong></li>\n<li>Experience with <strong>TypeScript</strong> and scalable CSS architecture</li>\n<li>A sharp eye for clean, user-friendly UI/UX design</li>\n<li>Proven ability to create responsive, cross-browser-compatible layouts</li>\n<li>Familiarity with object-oriented principles and modern dev tools</li>\n<li>Proficiency with <strong>Git</strong> (we use GitLab)</li>\n<li>Experience working with <strong>REST APIs</strong></li>\n<li>A proactive, ownership-driven mindset—you don’t wait for permission to solve problems</li>\n<li>Strong English communication skills, both spoken and written</li>\n</ul>\n<p><br><strong>Nice If You Have</strong></p>\n<ul>\n<li>Hands-on experience with <strong>CI/CD pipelines</strong></li>\n<li>Exposure to <strong>React</strong> or other modern JS frameworks</li>\n<li>Understanding of <strong>monorepo</strong> setups and code-sharing strategies</li>\n<li>Knowledge of <strong>performance testing tools</strong> and web optimization techniques</li>\n<li>Experience integrating <strong>payment gateways</strong></li>\n</ul>",
+      "languages": [
+        {
+          "type": "MUST",
+          "code": "en",
+          "level": "NATIVE"
+        }
+      ]
+    }
   },
   {
     "id": "front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-lubusz",
@@ -123,7 +468,76 @@
     },
     "url": "https://nofluffjobs.com/job/front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-lubusz",
     "source": "nofluffjobs",
-    "scrapedAt": 1772737432242
+    "scrapedAt": 1773235156240,
+    "requirements": {
+      "musts": [
+        {
+          "value": "Vue.js",
+          "type": "main"
+        },
+        {
+          "value": "MySQL",
+          "type": "main"
+        },
+        {
+          "value": "HTML5",
+          "type": "main"
+        },
+        {
+          "value": "CSS",
+          "type": "main"
+        },
+        {
+          "value": "JavaScript",
+          "type": "main"
+        },
+        {
+          "value": "Nuxt.js",
+          "type": "main"
+        },
+        {
+          "value": "SSR",
+          "type": "main"
+        },
+        {
+          "value": "TypeScript",
+          "type": "main"
+        },
+        {
+          "value": "UI",
+          "type": "main"
+        },
+        {
+          "value": "UX design",
+          "type": "main"
+        },
+        {
+          "value": "Git",
+          "type": "main"
+        },
+        {
+          "value": "GitLab",
+          "type": "main"
+        },
+        {
+          "value": "REST API",
+          "type": "main"
+        },
+        {
+          "value": "Communication skills",
+          "type": "other"
+        }
+      ],
+      "nices": [],
+      "description": "<p><strong>What You'll Need</strong></p>\n<ul>\n<li>5+ years of experience in modern front-end development</li>\n<li>Mastery of <strong>HTML5</strong>, <strong>CSS</strong>, and <strong>JavaScript (ES6+)</strong></li>\n<li>Deep knowledge of <strong>Vue.js</strong> (ideally Vue 3) and <strong>Nuxt.js</strong></li>\n<li>Strong understanding of <strong>SSR</strong>, performance tuning, and <strong>Core Web Vitals</strong></li>\n<li>Experience with <strong>TypeScript</strong> and scalable CSS architecture</li>\n<li>A sharp eye for clean, user-friendly UI/UX design</li>\n<li>Proven ability to create responsive, cross-browser-compatible layouts</li>\n<li>Familiarity with object-oriented principles and modern dev tools</li>\n<li>Proficiency with <strong>Git</strong> (we use GitLab)</li>\n<li>Experience working with <strong>REST APIs</strong></li>\n<li>A proactive, ownership-driven mindset—you don’t wait for permission to solve problems</li>\n<li>Strong English communication skills, both spoken and written</li>\n</ul>\n<p><br><strong>Nice If You Have</strong></p>\n<ul>\n<li>Hands-on experience with <strong>CI/CD pipelines</strong></li>\n<li>Exposure to <strong>React</strong> or other modern JS frameworks</li>\n<li>Understanding of <strong>monorepo</strong> setups and code-sharing strategies</li>\n<li>Knowledge of <strong>performance testing tools</strong> and web optimization techniques</li>\n<li>Experience integrating <strong>payment gateways</strong></li>\n</ul>",
+      "languages": [
+        {
+          "type": "MUST",
+          "code": "en",
+          "level": "NATIVE"
+        }
+      ]
+    }
   },
   {
     "id": "front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-lesser-poland",
@@ -144,7 +558,76 @@
     },
     "url": "https://nofluffjobs.com/job/front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-lesser-poland",
     "source": "nofluffjobs",
-    "scrapedAt": 1772737432242
+    "scrapedAt": 1773235156240,
+    "requirements": {
+      "musts": [
+        {
+          "value": "Vue.js",
+          "type": "main"
+        },
+        {
+          "value": "MySQL",
+          "type": "main"
+        },
+        {
+          "value": "HTML5",
+          "type": "main"
+        },
+        {
+          "value": "CSS",
+          "type": "main"
+        },
+        {
+          "value": "JavaScript",
+          "type": "main"
+        },
+        {
+          "value": "Nuxt.js",
+          "type": "main"
+        },
+        {
+          "value": "SSR",
+          "type": "main"
+        },
+        {
+          "value": "TypeScript",
+          "type": "main"
+        },
+        {
+          "value": "UI",
+          "type": "main"
+        },
+        {
+          "value": "UX design",
+          "type": "main"
+        },
+        {
+          "value": "Git",
+          "type": "main"
+        },
+        {
+          "value": "GitLab",
+          "type": "main"
+        },
+        {
+          "value": "REST API",
+          "type": "main"
+        },
+        {
+          "value": "Communication skills",
+          "type": "other"
+        }
+      ],
+      "nices": [],
+      "description": "<p><strong>What You'll Need</strong></p>\n<ul>\n<li>5+ years of experience in modern front-end development</li>\n<li>Mastery of <strong>HTML5</strong>, <strong>CSS</strong>, and <strong>JavaScript (ES6+)</strong></li>\n<li>Deep knowledge of <strong>Vue.js</strong> (ideally Vue 3) and <strong>Nuxt.js</strong></li>\n<li>Strong understanding of <strong>SSR</strong>, performance tuning, and <strong>Core Web Vitals</strong></li>\n<li>Experience with <strong>TypeScript</strong> and scalable CSS architecture</li>\n<li>A sharp eye for clean, user-friendly UI/UX design</li>\n<li>Proven ability to create responsive, cross-browser-compatible layouts</li>\n<li>Familiarity with object-oriented principles and modern dev tools</li>\n<li>Proficiency with <strong>Git</strong> (we use GitLab)</li>\n<li>Experience working with <strong>REST APIs</strong></li>\n<li>A proactive, ownership-driven mindset—you don’t wait for permission to solve problems</li>\n<li>Strong English communication skills, both spoken and written</li>\n</ul>\n<p><br><strong>Nice If You Have</strong></p>\n<ul>\n<li>Hands-on experience with <strong>CI/CD pipelines</strong></li>\n<li>Exposure to <strong>React</strong> or other modern JS frameworks</li>\n<li>Understanding of <strong>monorepo</strong> setups and code-sharing strategies</li>\n<li>Knowledge of <strong>performance testing tools</strong> and web optimization techniques</li>\n<li>Experience integrating <strong>payment gateways</strong></li>\n</ul>",
+      "languages": [
+        {
+          "type": "MUST",
+          "code": "en",
+          "level": "NATIVE"
+        }
+      ]
+    }
   },
   {
     "id": "front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-masovian",
@@ -165,7 +648,76 @@
     },
     "url": "https://nofluffjobs.com/job/front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-masovian",
     "source": "nofluffjobs",
-    "scrapedAt": 1772737432242
+    "scrapedAt": 1773235156240,
+    "requirements": {
+      "musts": [
+        {
+          "value": "Vue.js",
+          "type": "main"
+        },
+        {
+          "value": "MySQL",
+          "type": "main"
+        },
+        {
+          "value": "HTML5",
+          "type": "main"
+        },
+        {
+          "value": "CSS",
+          "type": "main"
+        },
+        {
+          "value": "JavaScript",
+          "type": "main"
+        },
+        {
+          "value": "Nuxt.js",
+          "type": "main"
+        },
+        {
+          "value": "SSR",
+          "type": "main"
+        },
+        {
+          "value": "TypeScript",
+          "type": "main"
+        },
+        {
+          "value": "UI",
+          "type": "main"
+        },
+        {
+          "value": "UX design",
+          "type": "main"
+        },
+        {
+          "value": "Git",
+          "type": "main"
+        },
+        {
+          "value": "GitLab",
+          "type": "main"
+        },
+        {
+          "value": "REST API",
+          "type": "main"
+        },
+        {
+          "value": "Communication skills",
+          "type": "other"
+        }
+      ],
+      "nices": [],
+      "description": "<p><strong>What You'll Need</strong></p>\n<ul>\n<li>5+ years of experience in modern front-end development</li>\n<li>Mastery of <strong>HTML5</strong>, <strong>CSS</strong>, and <strong>JavaScript (ES6+)</strong></li>\n<li>Deep knowledge of <strong>Vue.js</strong> (ideally Vue 3) and <strong>Nuxt.js</strong></li>\n<li>Strong understanding of <strong>SSR</strong>, performance tuning, and <strong>Core Web Vitals</strong></li>\n<li>Experience with <strong>TypeScript</strong> and scalable CSS architecture</li>\n<li>A sharp eye for clean, user-friendly UI/UX design</li>\n<li>Proven ability to create responsive, cross-browser-compatible layouts</li>\n<li>Familiarity with object-oriented principles and modern dev tools</li>\n<li>Proficiency with <strong>Git</strong> (we use GitLab)</li>\n<li>Experience working with <strong>REST APIs</strong></li>\n<li>A proactive, ownership-driven mindset—you don’t wait for permission to solve problems</li>\n<li>Strong English communication skills, both spoken and written</li>\n</ul>\n<p><br><strong>Nice If You Have</strong></p>\n<ul>\n<li>Hands-on experience with <strong>CI/CD pipelines</strong></li>\n<li>Exposure to <strong>React</strong> or other modern JS frameworks</li>\n<li>Understanding of <strong>monorepo</strong> setups and code-sharing strategies</li>\n<li>Knowledge of <strong>performance testing tools</strong> and web optimization techniques</li>\n<li>Experience integrating <strong>payment gateways</strong></li>\n</ul>",
+      "languages": [
+        {
+          "type": "MUST",
+          "code": "en",
+          "level": "NATIVE"
+        }
+      ]
+    }
   },
   {
     "id": "front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-opole",
@@ -186,7 +738,76 @@
     },
     "url": "https://nofluffjobs.com/job/front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-opole",
     "source": "nofluffjobs",
-    "scrapedAt": 1772737432242
+    "scrapedAt": 1773235156240,
+    "requirements": {
+      "musts": [
+        {
+          "value": "Vue.js",
+          "type": "main"
+        },
+        {
+          "value": "MySQL",
+          "type": "main"
+        },
+        {
+          "value": "HTML5",
+          "type": "main"
+        },
+        {
+          "value": "CSS",
+          "type": "main"
+        },
+        {
+          "value": "JavaScript",
+          "type": "main"
+        },
+        {
+          "value": "Nuxt.js",
+          "type": "main"
+        },
+        {
+          "value": "SSR",
+          "type": "main"
+        },
+        {
+          "value": "TypeScript",
+          "type": "main"
+        },
+        {
+          "value": "UI",
+          "type": "main"
+        },
+        {
+          "value": "UX design",
+          "type": "main"
+        },
+        {
+          "value": "Git",
+          "type": "main"
+        },
+        {
+          "value": "GitLab",
+          "type": "main"
+        },
+        {
+          "value": "REST API",
+          "type": "main"
+        },
+        {
+          "value": "Communication skills",
+          "type": "other"
+        }
+      ],
+      "nices": [],
+      "description": "<p><strong>What You'll Need</strong></p>\n<ul>\n<li>5+ years of experience in modern front-end development</li>\n<li>Mastery of <strong>HTML5</strong>, <strong>CSS</strong>, and <strong>JavaScript (ES6+)</strong></li>\n<li>Deep knowledge of <strong>Vue.js</strong> (ideally Vue 3) and <strong>Nuxt.js</strong></li>\n<li>Strong understanding of <strong>SSR</strong>, performance tuning, and <strong>Core Web Vitals</strong></li>\n<li>Experience with <strong>TypeScript</strong> and scalable CSS architecture</li>\n<li>A sharp eye for clean, user-friendly UI/UX design</li>\n<li>Proven ability to create responsive, cross-browser-compatible layouts</li>\n<li>Familiarity with object-oriented principles and modern dev tools</li>\n<li>Proficiency with <strong>Git</strong> (we use GitLab)</li>\n<li>Experience working with <strong>REST APIs</strong></li>\n<li>A proactive, ownership-driven mindset—you don’t wait for permission to solve problems</li>\n<li>Strong English communication skills, both spoken and written</li>\n</ul>\n<p><br><strong>Nice If You Have</strong></p>\n<ul>\n<li>Hands-on experience with <strong>CI/CD pipelines</strong></li>\n<li>Exposure to <strong>React</strong> or other modern JS frameworks</li>\n<li>Understanding of <strong>monorepo</strong> setups and code-sharing strategies</li>\n<li>Knowledge of <strong>performance testing tools</strong> and web optimization techniques</li>\n<li>Experience integrating <strong>payment gateways</strong></li>\n</ul>",
+      "languages": [
+        {
+          "type": "MUST",
+          "code": "en",
+          "level": "NATIVE"
+        }
+      ]
+    }
   },
   {
     "id": "front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-subcarpathian",
@@ -207,7 +828,76 @@
     },
     "url": "https://nofluffjobs.com/job/front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-subcarpathian",
     "source": "nofluffjobs",
-    "scrapedAt": 1772737432242
+    "scrapedAt": 1773235156240,
+    "requirements": {
+      "musts": [
+        {
+          "value": "Vue.js",
+          "type": "main"
+        },
+        {
+          "value": "MySQL",
+          "type": "main"
+        },
+        {
+          "value": "HTML5",
+          "type": "main"
+        },
+        {
+          "value": "CSS",
+          "type": "main"
+        },
+        {
+          "value": "JavaScript",
+          "type": "main"
+        },
+        {
+          "value": "Nuxt.js",
+          "type": "main"
+        },
+        {
+          "value": "SSR",
+          "type": "main"
+        },
+        {
+          "value": "TypeScript",
+          "type": "main"
+        },
+        {
+          "value": "UI",
+          "type": "main"
+        },
+        {
+          "value": "UX design",
+          "type": "main"
+        },
+        {
+          "value": "Git",
+          "type": "main"
+        },
+        {
+          "value": "GitLab",
+          "type": "main"
+        },
+        {
+          "value": "REST API",
+          "type": "main"
+        },
+        {
+          "value": "Communication skills",
+          "type": "other"
+        }
+      ],
+      "nices": [],
+      "description": "<p><strong>What You'll Need</strong></p>\n<ul>\n<li>5+ years of experience in modern front-end development</li>\n<li>Mastery of <strong>HTML5</strong>, <strong>CSS</strong>, and <strong>JavaScript (ES6+)</strong></li>\n<li>Deep knowledge of <strong>Vue.js</strong> (ideally Vue 3) and <strong>Nuxt.js</strong></li>\n<li>Strong understanding of <strong>SSR</strong>, performance tuning, and <strong>Core Web Vitals</strong></li>\n<li>Experience with <strong>TypeScript</strong> and scalable CSS architecture</li>\n<li>A sharp eye for clean, user-friendly UI/UX design</li>\n<li>Proven ability to create responsive, cross-browser-compatible layouts</li>\n<li>Familiarity with object-oriented principles and modern dev tools</li>\n<li>Proficiency with <strong>Git</strong> (we use GitLab)</li>\n<li>Experience working with <strong>REST APIs</strong></li>\n<li>A proactive, ownership-driven mindset—you don’t wait for permission to solve problems</li>\n<li>Strong English communication skills, both spoken and written</li>\n</ul>\n<p><br><strong>Nice If You Have</strong></p>\n<ul>\n<li>Hands-on experience with <strong>CI/CD pipelines</strong></li>\n<li>Exposure to <strong>React</strong> or other modern JS frameworks</li>\n<li>Understanding of <strong>monorepo</strong> setups and code-sharing strategies</li>\n<li>Knowledge of <strong>performance testing tools</strong> and web optimization techniques</li>\n<li>Experience integrating <strong>payment gateways</strong></li>\n</ul>",
+      "languages": [
+        {
+          "type": "MUST",
+          "code": "en",
+          "level": "NATIVE"
+        }
+      ]
+    }
   },
   {
     "id": "front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-podlaskie",
@@ -228,7 +918,76 @@
     },
     "url": "https://nofluffjobs.com/job/front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-podlaskie",
     "source": "nofluffjobs",
-    "scrapedAt": 1772737432242
+    "scrapedAt": 1773235156240,
+    "requirements": {
+      "musts": [
+        {
+          "value": "Vue.js",
+          "type": "main"
+        },
+        {
+          "value": "MySQL",
+          "type": "main"
+        },
+        {
+          "value": "HTML5",
+          "type": "main"
+        },
+        {
+          "value": "CSS",
+          "type": "main"
+        },
+        {
+          "value": "JavaScript",
+          "type": "main"
+        },
+        {
+          "value": "Nuxt.js",
+          "type": "main"
+        },
+        {
+          "value": "SSR",
+          "type": "main"
+        },
+        {
+          "value": "TypeScript",
+          "type": "main"
+        },
+        {
+          "value": "UI",
+          "type": "main"
+        },
+        {
+          "value": "UX design",
+          "type": "main"
+        },
+        {
+          "value": "Git",
+          "type": "main"
+        },
+        {
+          "value": "GitLab",
+          "type": "main"
+        },
+        {
+          "value": "REST API",
+          "type": "main"
+        },
+        {
+          "value": "Communication skills",
+          "type": "other"
+        }
+      ],
+      "nices": [],
+      "description": "<p><strong>What You'll Need</strong></p>\n<ul>\n<li>5+ years of experience in modern front-end development</li>\n<li>Mastery of <strong>HTML5</strong>, <strong>CSS</strong>, and <strong>JavaScript (ES6+)</strong></li>\n<li>Deep knowledge of <strong>Vue.js</strong> (ideally Vue 3) and <strong>Nuxt.js</strong></li>\n<li>Strong understanding of <strong>SSR</strong>, performance tuning, and <strong>Core Web Vitals</strong></li>\n<li>Experience with <strong>TypeScript</strong> and scalable CSS architecture</li>\n<li>A sharp eye for clean, user-friendly UI/UX design</li>\n<li>Proven ability to create responsive, cross-browser-compatible layouts</li>\n<li>Familiarity with object-oriented principles and modern dev tools</li>\n<li>Proficiency with <strong>Git</strong> (we use GitLab)</li>\n<li>Experience working with <strong>REST APIs</strong></li>\n<li>A proactive, ownership-driven mindset—you don’t wait for permission to solve problems</li>\n<li>Strong English communication skills, both spoken and written</li>\n</ul>\n<p><br><strong>Nice If You Have</strong></p>\n<ul>\n<li>Hands-on experience with <strong>CI/CD pipelines</strong></li>\n<li>Exposure to <strong>React</strong> or other modern JS frameworks</li>\n<li>Understanding of <strong>monorepo</strong> setups and code-sharing strategies</li>\n<li>Knowledge of <strong>performance testing tools</strong> and web optimization techniques</li>\n<li>Experience integrating <strong>payment gateways</strong></li>\n</ul>",
+      "languages": [
+        {
+          "type": "MUST",
+          "code": "en",
+          "level": "NATIVE"
+        }
+      ]
+    }
   },
   {
     "id": "front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-pomeranian",
@@ -249,7 +1008,76 @@
     },
     "url": "https://nofluffjobs.com/job/front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-pomeranian",
     "source": "nofluffjobs",
-    "scrapedAt": 1772737432242
+    "scrapedAt": 1773235156240,
+    "requirements": {
+      "musts": [
+        {
+          "value": "Vue.js",
+          "type": "main"
+        },
+        {
+          "value": "MySQL",
+          "type": "main"
+        },
+        {
+          "value": "HTML5",
+          "type": "main"
+        },
+        {
+          "value": "CSS",
+          "type": "main"
+        },
+        {
+          "value": "JavaScript",
+          "type": "main"
+        },
+        {
+          "value": "Nuxt.js",
+          "type": "main"
+        },
+        {
+          "value": "SSR",
+          "type": "main"
+        },
+        {
+          "value": "TypeScript",
+          "type": "main"
+        },
+        {
+          "value": "UI",
+          "type": "main"
+        },
+        {
+          "value": "UX design",
+          "type": "main"
+        },
+        {
+          "value": "Git",
+          "type": "main"
+        },
+        {
+          "value": "GitLab",
+          "type": "main"
+        },
+        {
+          "value": "REST API",
+          "type": "main"
+        },
+        {
+          "value": "Communication skills",
+          "type": "other"
+        }
+      ],
+      "nices": [],
+      "description": "<p><strong>What You'll Need</strong></p>\n<ul>\n<li>5+ years of experience in modern front-end development</li>\n<li>Mastery of <strong>HTML5</strong>, <strong>CSS</strong>, and <strong>JavaScript (ES6+)</strong></li>\n<li>Deep knowledge of <strong>Vue.js</strong> (ideally Vue 3) and <strong>Nuxt.js</strong></li>\n<li>Strong understanding of <strong>SSR</strong>, performance tuning, and <strong>Core Web Vitals</strong></li>\n<li>Experience with <strong>TypeScript</strong> and scalable CSS architecture</li>\n<li>A sharp eye for clean, user-friendly UI/UX design</li>\n<li>Proven ability to create responsive, cross-browser-compatible layouts</li>\n<li>Familiarity with object-oriented principles and modern dev tools</li>\n<li>Proficiency with <strong>Git</strong> (we use GitLab)</li>\n<li>Experience working with <strong>REST APIs</strong></li>\n<li>A proactive, ownership-driven mindset—you don’t wait for permission to solve problems</li>\n<li>Strong English communication skills, both spoken and written</li>\n</ul>\n<p><br><strong>Nice If You Have</strong></p>\n<ul>\n<li>Hands-on experience with <strong>CI/CD pipelines</strong></li>\n<li>Exposure to <strong>React</strong> or other modern JS frameworks</li>\n<li>Understanding of <strong>monorepo</strong> setups and code-sharing strategies</li>\n<li>Knowledge of <strong>performance testing tools</strong> and web optimization techniques</li>\n<li>Experience integrating <strong>payment gateways</strong></li>\n</ul>",
+      "languages": [
+        {
+          "type": "MUST",
+          "code": "en",
+          "level": "NATIVE"
+        }
+      ]
+    }
   },
   {
     "id": "front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-silesian",
@@ -270,7 +1098,76 @@
     },
     "url": "https://nofluffjobs.com/job/front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-silesian",
     "source": "nofluffjobs",
-    "scrapedAt": 1772737432242
+    "scrapedAt": 1773235156240,
+    "requirements": {
+      "musts": [
+        {
+          "value": "Vue.js",
+          "type": "main"
+        },
+        {
+          "value": "MySQL",
+          "type": "main"
+        },
+        {
+          "value": "HTML5",
+          "type": "main"
+        },
+        {
+          "value": "CSS",
+          "type": "main"
+        },
+        {
+          "value": "JavaScript",
+          "type": "main"
+        },
+        {
+          "value": "Nuxt.js",
+          "type": "main"
+        },
+        {
+          "value": "SSR",
+          "type": "main"
+        },
+        {
+          "value": "TypeScript",
+          "type": "main"
+        },
+        {
+          "value": "UI",
+          "type": "main"
+        },
+        {
+          "value": "UX design",
+          "type": "main"
+        },
+        {
+          "value": "Git",
+          "type": "main"
+        },
+        {
+          "value": "GitLab",
+          "type": "main"
+        },
+        {
+          "value": "REST API",
+          "type": "main"
+        },
+        {
+          "value": "Communication skills",
+          "type": "other"
+        }
+      ],
+      "nices": [],
+      "description": "<p><strong>What You'll Need</strong></p>\n<ul>\n<li>5+ years of experience in modern front-end development</li>\n<li>Mastery of <strong>HTML5</strong>, <strong>CSS</strong>, and <strong>JavaScript (ES6+)</strong></li>\n<li>Deep knowledge of <strong>Vue.js</strong> (ideally Vue 3) and <strong>Nuxt.js</strong></li>\n<li>Strong understanding of <strong>SSR</strong>, performance tuning, and <strong>Core Web Vitals</strong></li>\n<li>Experience with <strong>TypeScript</strong> and scalable CSS architecture</li>\n<li>A sharp eye for clean, user-friendly UI/UX design</li>\n<li>Proven ability to create responsive, cross-browser-compatible layouts</li>\n<li>Familiarity with object-oriented principles and modern dev tools</li>\n<li>Proficiency with <strong>Git</strong> (we use GitLab)</li>\n<li>Experience working with <strong>REST APIs</strong></li>\n<li>A proactive, ownership-driven mindset—you don’t wait for permission to solve problems</li>\n<li>Strong English communication skills, both spoken and written</li>\n</ul>\n<p><br><strong>Nice If You Have</strong></p>\n<ul>\n<li>Hands-on experience with <strong>CI/CD pipelines</strong></li>\n<li>Exposure to <strong>React</strong> or other modern JS frameworks</li>\n<li>Understanding of <strong>monorepo</strong> setups and code-sharing strategies</li>\n<li>Knowledge of <strong>performance testing tools</strong> and web optimization techniques</li>\n<li>Experience integrating <strong>payment gateways</strong></li>\n</ul>",
+      "languages": [
+        {
+          "type": "MUST",
+          "code": "en",
+          "level": "NATIVE"
+        }
+      ]
+    }
   },
   {
     "id": "front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-holy-cross",
@@ -291,7 +1188,76 @@
     },
     "url": "https://nofluffjobs.com/job/front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-holy-cross",
     "source": "nofluffjobs",
-    "scrapedAt": 1772737432242
+    "scrapedAt": 1773235156240,
+    "requirements": {
+      "musts": [
+        {
+          "value": "Vue.js",
+          "type": "main"
+        },
+        {
+          "value": "MySQL",
+          "type": "main"
+        },
+        {
+          "value": "HTML5",
+          "type": "main"
+        },
+        {
+          "value": "CSS",
+          "type": "main"
+        },
+        {
+          "value": "JavaScript",
+          "type": "main"
+        },
+        {
+          "value": "Nuxt.js",
+          "type": "main"
+        },
+        {
+          "value": "SSR",
+          "type": "main"
+        },
+        {
+          "value": "TypeScript",
+          "type": "main"
+        },
+        {
+          "value": "UI",
+          "type": "main"
+        },
+        {
+          "value": "UX design",
+          "type": "main"
+        },
+        {
+          "value": "Git",
+          "type": "main"
+        },
+        {
+          "value": "GitLab",
+          "type": "main"
+        },
+        {
+          "value": "REST API",
+          "type": "main"
+        },
+        {
+          "value": "Communication skills",
+          "type": "other"
+        }
+      ],
+      "nices": [],
+      "description": "<p><strong>What You'll Need</strong></p>\n<ul>\n<li>5+ years of experience in modern front-end development</li>\n<li>Mastery of <strong>HTML5</strong>, <strong>CSS</strong>, and <strong>JavaScript (ES6+)</strong></li>\n<li>Deep knowledge of <strong>Vue.js</strong> (ideally Vue 3) and <strong>Nuxt.js</strong></li>\n<li>Strong understanding of <strong>SSR</strong>, performance tuning, and <strong>Core Web Vitals</strong></li>\n<li>Experience with <strong>TypeScript</strong> and scalable CSS architecture</li>\n<li>A sharp eye for clean, user-friendly UI/UX design</li>\n<li>Proven ability to create responsive, cross-browser-compatible layouts</li>\n<li>Familiarity with object-oriented principles and modern dev tools</li>\n<li>Proficiency with <strong>Git</strong> (we use GitLab)</li>\n<li>Experience working with <strong>REST APIs</strong></li>\n<li>A proactive, ownership-driven mindset—you don’t wait for permission to solve problems</li>\n<li>Strong English communication skills, both spoken and written</li>\n</ul>\n<p><br><strong>Nice If You Have</strong></p>\n<ul>\n<li>Hands-on experience with <strong>CI/CD pipelines</strong></li>\n<li>Exposure to <strong>React</strong> or other modern JS frameworks</li>\n<li>Understanding of <strong>monorepo</strong> setups and code-sharing strategies</li>\n<li>Knowledge of <strong>performance testing tools</strong> and web optimization techniques</li>\n<li>Experience integrating <strong>payment gateways</strong></li>\n</ul>",
+      "languages": [
+        {
+          "type": "MUST",
+          "code": "en",
+          "level": "NATIVE"
+        }
+      ]
+    }
   },
   {
     "id": "front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-warmian-masurian",
@@ -312,7 +1278,76 @@
     },
     "url": "https://nofluffjobs.com/job/front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-warmian-masurian",
     "source": "nofluffjobs",
-    "scrapedAt": 1772737432242
+    "scrapedAt": 1773235156240,
+    "requirements": {
+      "musts": [
+        {
+          "value": "Vue.js",
+          "type": "main"
+        },
+        {
+          "value": "MySQL",
+          "type": "main"
+        },
+        {
+          "value": "HTML5",
+          "type": "main"
+        },
+        {
+          "value": "CSS",
+          "type": "main"
+        },
+        {
+          "value": "JavaScript",
+          "type": "main"
+        },
+        {
+          "value": "Nuxt.js",
+          "type": "main"
+        },
+        {
+          "value": "SSR",
+          "type": "main"
+        },
+        {
+          "value": "TypeScript",
+          "type": "main"
+        },
+        {
+          "value": "UI",
+          "type": "main"
+        },
+        {
+          "value": "UX design",
+          "type": "main"
+        },
+        {
+          "value": "Git",
+          "type": "main"
+        },
+        {
+          "value": "GitLab",
+          "type": "main"
+        },
+        {
+          "value": "REST API",
+          "type": "main"
+        },
+        {
+          "value": "Communication skills",
+          "type": "other"
+        }
+      ],
+      "nices": [],
+      "description": "<p><strong>What You'll Need</strong></p>\n<ul>\n<li>5+ years of experience in modern front-end development</li>\n<li>Mastery of <strong>HTML5</strong>, <strong>CSS</strong>, and <strong>JavaScript (ES6+)</strong></li>\n<li>Deep knowledge of <strong>Vue.js</strong> (ideally Vue 3) and <strong>Nuxt.js</strong></li>\n<li>Strong understanding of <strong>SSR</strong>, performance tuning, and <strong>Core Web Vitals</strong></li>\n<li>Experience with <strong>TypeScript</strong> and scalable CSS architecture</li>\n<li>A sharp eye for clean, user-friendly UI/UX design</li>\n<li>Proven ability to create responsive, cross-browser-compatible layouts</li>\n<li>Familiarity with object-oriented principles and modern dev tools</li>\n<li>Proficiency with <strong>Git</strong> (we use GitLab)</li>\n<li>Experience working with <strong>REST APIs</strong></li>\n<li>A proactive, ownership-driven mindset—you don’t wait for permission to solve problems</li>\n<li>Strong English communication skills, both spoken and written</li>\n</ul>\n<p><br><strong>Nice If You Have</strong></p>\n<ul>\n<li>Hands-on experience with <strong>CI/CD pipelines</strong></li>\n<li>Exposure to <strong>React</strong> or other modern JS frameworks</li>\n<li>Understanding of <strong>monorepo</strong> setups and code-sharing strategies</li>\n<li>Knowledge of <strong>performance testing tools</strong> and web optimization techniques</li>\n<li>Experience integrating <strong>payment gateways</strong></li>\n</ul>",
+      "languages": [
+        {
+          "type": "MUST",
+          "code": "en",
+          "level": "NATIVE"
+        }
+      ]
+    }
   },
   {
     "id": "front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-greater-poland",
@@ -333,7 +1368,76 @@
     },
     "url": "https://nofluffjobs.com/job/front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-greater-poland",
     "source": "nofluffjobs",
-    "scrapedAt": 1772737432242
+    "scrapedAt": 1773235156240,
+    "requirements": {
+      "musts": [
+        {
+          "value": "Vue.js",
+          "type": "main"
+        },
+        {
+          "value": "MySQL",
+          "type": "main"
+        },
+        {
+          "value": "HTML5",
+          "type": "main"
+        },
+        {
+          "value": "CSS",
+          "type": "main"
+        },
+        {
+          "value": "JavaScript",
+          "type": "main"
+        },
+        {
+          "value": "Nuxt.js",
+          "type": "main"
+        },
+        {
+          "value": "SSR",
+          "type": "main"
+        },
+        {
+          "value": "TypeScript",
+          "type": "main"
+        },
+        {
+          "value": "UI",
+          "type": "main"
+        },
+        {
+          "value": "UX design",
+          "type": "main"
+        },
+        {
+          "value": "Git",
+          "type": "main"
+        },
+        {
+          "value": "GitLab",
+          "type": "main"
+        },
+        {
+          "value": "REST API",
+          "type": "main"
+        },
+        {
+          "value": "Communication skills",
+          "type": "other"
+        }
+      ],
+      "nices": [],
+      "description": "<p><strong>What You'll Need</strong></p>\n<ul>\n<li>5+ years of experience in modern front-end development</li>\n<li>Mastery of <strong>HTML5</strong>, <strong>CSS</strong>, and <strong>JavaScript (ES6+)</strong></li>\n<li>Deep knowledge of <strong>Vue.js</strong> (ideally Vue 3) and <strong>Nuxt.js</strong></li>\n<li>Strong understanding of <strong>SSR</strong>, performance tuning, and <strong>Core Web Vitals</strong></li>\n<li>Experience with <strong>TypeScript</strong> and scalable CSS architecture</li>\n<li>A sharp eye for clean, user-friendly UI/UX design</li>\n<li>Proven ability to create responsive, cross-browser-compatible layouts</li>\n<li>Familiarity with object-oriented principles and modern dev tools</li>\n<li>Proficiency with <strong>Git</strong> (we use GitLab)</li>\n<li>Experience working with <strong>REST APIs</strong></li>\n<li>A proactive, ownership-driven mindset—you don’t wait for permission to solve problems</li>\n<li>Strong English communication skills, both spoken and written</li>\n</ul>\n<p><br><strong>Nice If You Have</strong></p>\n<ul>\n<li>Hands-on experience with <strong>CI/CD pipelines</strong></li>\n<li>Exposure to <strong>React</strong> or other modern JS frameworks</li>\n<li>Understanding of <strong>monorepo</strong> setups and code-sharing strategies</li>\n<li>Knowledge of <strong>performance testing tools</strong> and web optimization techniques</li>\n<li>Experience integrating <strong>payment gateways</strong></li>\n</ul>",
+      "languages": [
+        {
+          "type": "MUST",
+          "code": "en",
+          "level": "NATIVE"
+        }
+      ]
+    }
   },
   {
     "id": "front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-west-pomeranian",
@@ -354,28 +1458,76 @@
     },
     "url": "https://nofluffjobs.com/job/front-end-developer-vue-js-fully-remote-within-europe-m-f-d-jobleads-west-pomeranian",
     "source": "nofluffjobs",
-    "scrapedAt": 1772737432242
-  },
-  {
-    "id": "software-engineer-iii-extract-box-Warsaw",
-    "title": "Software Engineer III, Extract",
-    "company": "Box Inc.",
-    "seniority": [
-      "Mid"
-    ],
-    "technology": "JavaScript",
-    "remote": false,
-    "salary": {
-      "from": 21000,
-      "to": 29000,
-      "type": "permanent",
-      "currency": "PLN",
-      "disclosedAt": "VISIBLE",
-      "flexibleUpperBound": false
-    },
-    "url": "https://nofluffjobs.com/job/software-engineer-iii-extract-box-warsaw",
-    "source": "nofluffjobs",
-    "scrapedAt": 1772737432242
+    "scrapedAt": 1773235156240,
+    "requirements": {
+      "musts": [
+        {
+          "value": "Vue.js",
+          "type": "main"
+        },
+        {
+          "value": "MySQL",
+          "type": "main"
+        },
+        {
+          "value": "HTML5",
+          "type": "main"
+        },
+        {
+          "value": "CSS",
+          "type": "main"
+        },
+        {
+          "value": "JavaScript",
+          "type": "main"
+        },
+        {
+          "value": "Nuxt.js",
+          "type": "main"
+        },
+        {
+          "value": "SSR",
+          "type": "main"
+        },
+        {
+          "value": "TypeScript",
+          "type": "main"
+        },
+        {
+          "value": "UI",
+          "type": "main"
+        },
+        {
+          "value": "UX design",
+          "type": "main"
+        },
+        {
+          "value": "Git",
+          "type": "main"
+        },
+        {
+          "value": "GitLab",
+          "type": "main"
+        },
+        {
+          "value": "REST API",
+          "type": "main"
+        },
+        {
+          "value": "Communication skills",
+          "type": "other"
+        }
+      ],
+      "nices": [],
+      "description": "<p><strong>What You'll Need</strong></p>\n<ul>\n<li>5+ years of experience in modern front-end development</li>\n<li>Mastery of <strong>HTML5</strong>, <strong>CSS</strong>, and <strong>JavaScript (ES6+)</strong></li>\n<li>Deep knowledge of <strong>Vue.js</strong> (ideally Vue 3) and <strong>Nuxt.js</strong></li>\n<li>Strong understanding of <strong>SSR</strong>, performance tuning, and <strong>Core Web Vitals</strong></li>\n<li>Experience with <strong>TypeScript</strong> and scalable CSS architecture</li>\n<li>A sharp eye for clean, user-friendly UI/UX design</li>\n<li>Proven ability to create responsive, cross-browser-compatible layouts</li>\n<li>Familiarity with object-oriented principles and modern dev tools</li>\n<li>Proficiency with <strong>Git</strong> (we use GitLab)</li>\n<li>Experience working with <strong>REST APIs</strong></li>\n<li>A proactive, ownership-driven mindset—you don’t wait for permission to solve problems</li>\n<li>Strong English communication skills, both spoken and written</li>\n</ul>\n<p><br><strong>Nice If You Have</strong></p>\n<ul>\n<li>Hands-on experience with <strong>CI/CD pipelines</strong></li>\n<li>Exposure to <strong>React</strong> or other modern JS frameworks</li>\n<li>Understanding of <strong>monorepo</strong> setups and code-sharing strategies</li>\n<li>Knowledge of <strong>performance testing tools</strong> and web optimization techniques</li>\n<li>Experience integrating <strong>payment gateways</strong></li>\n</ul>",
+      "languages": [
+        {
+          "type": "MUST",
+          "code": "en",
+          "level": "NATIVE"
+        }
+      ]
+    }
   },
   {
     "id": "frontend-engineer-adtech-ringier-axel-springer-tech-Kraków",
@@ -396,7 +1548,62 @@
     },
     "url": "https://nofluffjobs.com/job/frontend-engineer-adtech-ringier-axel-springer-tech-krakow",
     "source": "nofluffjobs",
-    "scrapedAt": 1772737432242
+    "scrapedAt": 1773235156240,
+    "requirements": {
+      "musts": [
+        {
+          "value": "JavaScript",
+          "type": "main"
+        },
+        {
+          "value": "TypeScript",
+          "type": "main"
+        },
+        {
+          "value": "github copilot",
+          "type": "main"
+        },
+        {
+          "value": "agentic code",
+          "type": "main"
+        },
+        {
+          "value": "Chrome DevTools",
+          "type": "other"
+        },
+        {
+          "value": "GitHub Copliot",
+          "type": "main"
+        }
+      ],
+      "nices": [
+        {
+          "value": "Node.js",
+          "type": "main"
+        },
+        {
+          "value": "Python",
+          "type": "main"
+        },
+        {
+          "value": "GPT",
+          "type": "main"
+        }
+      ],
+      "description": "<ul></ul>\n<p><strong>Wymagania:</strong></p>\n<ul>\n<li>Min. 3 lata doświadczenia w obszarze AdTech lub frontend developmentu z reklamą</li>\n<li>Bardzo dobra znajomość JavaScript/TypeScript, szczególnie w kontekście client-side ad serving</li>\n<li>Doświadczenie w pracy z Google Ad Manager i podstawowa znajomość AdX</li>\n<li>Praktyczne doświadczenie z header bidding i Prebid.js</li>\n<li>Znajomość formatów reklamowych: display, video (VAST), native</li>\n<li>Podstawowa znajomość protokołów RTB i ekosystemu programmatic</li>\n<li>Umiejętność pracy z narzędziami debugowania (Chrome DevTools, Charles, Fiddler)</li>\n<li>Zrozumienie zagadnień wydajności frontendu i real-time processing</li>\n<li>Otwartość / doświadczenie w pracy z nowoczesnymi narzędziami wspierającymi development (Agentic Coding - GitHub Copilot, Claude Code)</li>\n</ul>\n<p><strong>Mile widziane:</strong></p>\n<ul>\n<li>Doświadczenie z Google Publisher Tag (GPT) i lazy loadingiem reklam</li>\n<li>Znajomość CMP i podstaw TCF 2.0</li>\n<li>Doświadczenie z alternatywnymi źródłami demand (Amazon TAM/UAM, FAN)</li>\n<li>Podstawowa znajomość backendu (Node.js, Python)</li>\n</ul>",
+      "languages": [
+        {
+          "type": "MUST",
+          "code": "pl",
+          "level": "C1"
+        },
+        {
+          "type": "MUST",
+          "code": "en",
+          "level": "B2"
+        }
+      ]
+    }
   },
   {
     "id": "full-stack-developer-angular-javascript-motorola-solutions-systems-polska-Kraków-1",
@@ -417,6 +1624,35 @@
     },
     "url": "https://nofluffjobs.com/job/full-stack-developer-angular-javascript-motorola-solutions-systems-polska-krakow-1",
     "source": "nofluffjobs",
-    "scrapedAt": 1772737432242
+    "scrapedAt": 1773235156240,
+    "requirements": {
+      "musts": [
+        {
+          "value": "Angular",
+          "type": "main"
+        },
+        {
+          "value": "JavaScript",
+          "type": "main"
+        },
+        {
+          "value": "TypeScript",
+          "type": "main"
+        }
+      ],
+      "nices": [
+        {
+          "value": "C++",
+          "type": "main"
+        }
+      ],
+      "description": "<ul>\n<li>4+ years of hands on experience as a front-end developer (Angular framework, TypeScript/JavaScript, HTML5/CSS3)</li>\n<li>back-end development experience using TypeScript or JavaScript</li>\n<li>development skills in C++ or willingness to quickly learn and apply C++ programming skills and Object Oriented programming principles</li>\n<li>ability to work on any problem type (full-stack development approach &amp; support for the complete development life cycle)</li>\n<li>good communication and collaboration skills </li>\n<li>fluent level of English</li>\n<li>agile mindset</li>\n</ul>",
+      "languages": [
+        {
+          "type": "MUST",
+          "code": "en"
+        }
+      ]
+    }
   }
 ]

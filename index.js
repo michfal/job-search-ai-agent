@@ -1,14 +1,18 @@
 import { getAllOffers } from "./src/scrapers/index.js"
-import { saveJSON } from "./src/utils/saveJSON.js"
 import { frontendFilter } from "./src/filters/frontendFilter.js"
+import { scrapeJobDetails } from "./src/scrapers/jobDetails.js"
+import { deduplicateOffers } from "./src/utils/deduplicateOffers.js"
+import { saveJSON } from "./src/utils/saveJSON.js"
 
 async function run() {
 
   const offers = await getAllOffers()
 
-  const filtered = frontendFilter(offers)
+  const unique = deduplicateOffers(offers)
+  const filtered = frontendFilter(unique)
+  const jobDetails = await scrapeJobDetails(filtered)
 
-  saveJSON("./data/raw_offers.json", filtered)
+  saveJSON("./data/raw_offers.json", jobDetails)
 
   console.log("Filtered offers:", filtered.length)
 
