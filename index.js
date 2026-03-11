@@ -3,6 +3,7 @@ import { frontendFilter } from "./src/filters/frontendFilter.js"
 import { scrapeJobDetails } from "./src/scrapers/jobDetails.js"
 import { deduplicateOffers } from "./src/utils/deduplicateOffers.js"
 import { saveJSON } from "./src/utils/saveJSON.js"
+import { prepareOffers } from "./src/utils/prepareOffers.js"
 
 async function run() {
 
@@ -12,7 +13,9 @@ async function run() {
   const filtered = frontendFilter(unique)
   const jobDetails = await scrapeJobDetails(filtered)
 
-  saveJSON("./data/raw_offers.json", jobDetails)
+  const prepared = prepareOffers(jobDetails)
+
+  saveJSON("./data/raw_offers.json", prepared)
 
   console.log("Filtered offers:", filtered.length)
 
