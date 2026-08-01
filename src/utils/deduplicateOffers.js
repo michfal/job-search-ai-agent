@@ -1,17 +1,32 @@
 export function deduplicateOffers(offers) {
 
-  const seen = new Set()
+  const unique = new Map()
 
-  return offers.filter(offer => {
+  for (const offer of offers) {
 
-    if (seen.has(offer.id)) {
-      return false
+    const key = [
+      offer.company,
+      offer.title,
+      JSON.stringify(offer.requirements.musts)
+    ].join("|")
+
+
+    if (!unique.has(key)) {
+
+      unique.set(key, {
+        ...offer,
+        locations: []
+      })
+
     }
 
-    seen.add(offer.id)
 
-    return true
+    const location = offer.id.split("-").pop()
 
-  })
+    unique.get(key).locations.push(location)
+
+  }
+
+  return [...unique.values()]
 
 }
