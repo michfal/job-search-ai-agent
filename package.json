@@ -5,7 +5,9 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "update:offers": "node src/pipelines/updateOffers.js",
+    "update:profile": "node src/pipelines/updateProfile.js",
+    "rank": "node src/pipelines/rankOffers.js"
   },
   "author": "Michal Fal",
   "license": "ISC",
