@@ -20,12 +20,16 @@ export const updateOffers = async () => {
   saveJSON('./data/with_details.json', jobDetails);
 
   // Sort by company (for analytic)
-  // const sortedByCompany = await sortByCompany(jobDetails);
-  // saveJSON('./data/data_by_company.json', jobDetails);
+  // const sortedByCompany = await sortByCompany(offers);
+  // saveJSON('./data/data_by_company.json', sortedByCompany);
   // console.log(sortedByCompany);
 
   const deduplicated = deduplicateOffers(jobDetails);
   console.log('Deduplicated offers:', deduplicated.length);
+
+  // Sort by company (for analytic)
+  const sortedByCompany = await sortByCompany(deduplicated);
+  saveJSON('./data/data_by_company.json', sortedByCompany);
 
   const prepared = prepareOffers(deduplicated);
   console.log('Prepared offers:', prepared.length);
@@ -41,5 +45,3 @@ export const updateOffers = async () => {
 
   console.log('updateOffers.js loaded');
 };
-
-updateOffers().catch(console.error);

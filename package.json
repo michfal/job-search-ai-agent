@@ -5,9 +5,9 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "update:offers": "node src/pipelines/updateOffers.js",
-    "update:profile": "node src/pipelines/updateProfile.js",
-    "rank": "node src/pipelines/rankOffers.js"
+    "update:offers": "node src/pipelines/runUpdateOffers.js",
+    "update:profile": "node src/pipelines/runUpdateProfile.js",
+    "rank": "node src/pipelines/runRankOffersPipeline.js"
   },
   "author": "Michal Fal",
   "license": "ISC",

@@ -16,6 +16,9 @@ export const rankOffersPipeline = async () => {
     ranked.slice(0, 10).map((x) => ({
       score: x.score,
       title: x.title,
+      company: x.company,
+      technology: x.technology,
+      salary: x.salary,
     })),
   );
 };
